@@ -2,7 +2,7 @@ import { Outlet, Link } from "react-router";
 
 const Layout = () => {
   return (
-    <>
+    <div className="flex flex-col h-full w-full overflow-hidden">
       {/* <nav className=" flex border ">
         <ul className=" flex">
           <li>
@@ -18,7 +18,7 @@ const Layout = () => {
       </nav> */}
 
       <Outlet />
-    </>
+    </div>
   )
 };
 

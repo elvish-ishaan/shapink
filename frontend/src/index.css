@@ -1,3 +1,18 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Ensure full height of HTML and body */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Make sure the board takes up full space */
+.h-screen, .w-screen {
+  height: 100vh !important;
+  width: 100vw !important;
+}

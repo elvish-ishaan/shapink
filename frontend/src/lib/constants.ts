@@ -1,4 +1,4 @@
-import {  Circle, PenIcon,RectangleHorizontal } from "lucide-react";
+import {  Circle, PenIcon,RectangleHorizontal, Slash } from "lucide-react";
 
 
 
@@ -15,6 +15,11 @@ export const ToolbarShapes =  [
     },
     {
         name: 'line',
+        icon: Slash,
+
+    },
+    {
+        name: 'text',
         icon: PenIcon,
 
     },

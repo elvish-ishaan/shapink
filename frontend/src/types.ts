@@ -1,15 +1,22 @@
+export type shapeType = "rectangle" | "circle" | "line" | "text";
+
 export interface ShapeStruct {
     id: string;
-    type: 'rectangle' | 'circle' | 'line' | 'polygon' | 'path'; // Add more shapes as needed
+    type: shapeType;
     x: number;
     y: number;
-    x2?: number; //for drawing lines
-    y2?: number;
-    // Add specific properties for each shape type:
     width?: number;
     height?: number;
     radius?: number;
-    points?: number[][]; // For polygon and path
-  }
-
-export type shapeType = 'rectangle' | 'circle' | 'line' | 'polygon' | 'path'; // Add more shapes as needed
+    x2?: number;
+    y2?: number;
+    text?: string;
+    fontSize?: number;
+    fontFamily?: string;
+    fontColor?: string;
+    isBold?: boolean;
+    isItalic?: boolean;
+    rotation?: number; // Add rotation angle in degrees
+    originX?: number; // Add rotation origin X coordinate
+    originY?: number; // Add rotation origin Y coordinate
+}
